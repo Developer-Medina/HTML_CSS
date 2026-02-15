@@ -1,0 +1,98 @@
+@charset 'UTF-8';
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --corFundoEscuro1: #a8a8a8;
+    --corFundoEscuro2: #535353;
+    --corFundoClaro1: #cecece;
+    --corFonte1: #0f0f0f;
+    --corFonte2: #cecece;
+    --fontePadrao: "Roboto", sans-serif; 
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    height: 100dvh;
+}
+
+body {
+    font-family: var(--fontePadrao);
+    font-size: 1em;
+    color: var(--corFonte1);
+    background-color: var(--corFundoEscuro2);
+}
+
+header {
+    background-color: var(--corFundoClaro1);
+    padding: 1em;
+    margin: 1em auto;
+    border-radius: 1em;
+    max-width: 1200px; /*Isso garante que, mesmo em 4800px, nunca ultrapassaremos 1200px de largura*/
+    min-width: 460px; /*Isso também garante que o mínimo vai ser 460px sob qualquer tela!*/
+    width: calc(100% - 2em); /*Isso garante que sempre ocupará o máximo disponível, mas, que sempre teremos 2em de margem lateral*/
+    min-height: 4rem;
+}
+
+nav {
+    background-color: #535353;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 1em;
+    box-shadow: 0px 0px 5px 1px rgba(0, 0, 0, 0.322);
+    border-radius: 0.3em;
+}
+
+nav a {
+    text-decoration: none;
+    color: #cecece;         
+    padding: 0.3rem;
+    border-radius: 0.3rem;
+    transition: background-color 0.4s ease;
+}
+
+nav a:hover {
+    background-color: var(--corFundoEscuro1);
+
+}
+
+section {
+    background-color: #cecece;
+    padding: 2em;
+    margin: 1em;
+    border-radius: 1em;
+}
+
+footer {
+    background-color: #292929;
+    color: #cecece;
+    padding: 2em;
+    margin: 1em;
+    border-radius: 1em;
+}
+
+footer > p {
+    text-align: center;
+}
+
+
+div.video {
+    position: relative;
+    margin: 0px -20px 30px -20px;
+    padding: 20px;
+    padding-bottom: 50%; /*Vai fazer a div crescer para baixo, vamos alterando para reduzir as barras laterais*/
+}
+
+div.video > iframe {
+    position: absolute; /*Permite mexer com o top e left*/
+    top: 5%;
+    left: 5%;
+    width: 90%;
+    height: 90%;
+}

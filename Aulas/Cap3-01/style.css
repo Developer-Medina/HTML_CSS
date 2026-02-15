@@ -1,0 +1,22 @@
+
+
+div.quadrado {
+    display: inline-block;
+    border: 1px solid black;
+    border-radius: 0.5rem;
+    background-color: lightgray;
+    width: 300px;
+    height: 300px;
+}
+
+div#q1 {
+    background-color: skyblue;
+}
+
+div#q2 {
+    background-image: linear-gradient(180deg, #fffc52, #af1212);
+}
+
+div#q3 {
+    background-image: url('../../Docs/img/pattern003.png'); /*Quando só fazemos isso ele cria várias imagens para preencher pois a imagem é pequena*/
+}

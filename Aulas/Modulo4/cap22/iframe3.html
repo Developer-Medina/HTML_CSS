@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uso de iframes</title>
+
+    <style>
+        @charset 'UTF-8';
+
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+        body {
+            background-color: #fff;
+            font-family: 'Roboto', sans-serif;
+            color: #000;            
+        }
+
+        #tela {
+            width: 95vw;
+            box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.253);
+            height: 500px;
+            border-radius: 0.6rem;
+        }
+
+
+    </style>
+
+
+</head>
+<body>
+
+    <h1>Faça uma escolha!</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit, quos. Architecto eligendi qui culpa ipsum, voluptates nulla distinctio reprehenderit? Mollitia soluta sint magnam beatae earum, quaerat inventore fuga eligendi in!</p>
+    
+    <ul>
+        <li><a href="paginas-extras/pag001.html" target="tela1">Primeira página</a></li>
+        <li><a href="paginas-extras/pag002.html" target="tela1">Segunda página</a></li>
+        <li><a href="paginas-extras/pag003.html" target="tela1">Terceira página</a></li>
+    </ul>
+    
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat nihil velit cupiditate ullam consequuntur ratione itaque et, perspiciatis exercitationem error ipsam corrupti, veniam consectetur praesentium eaque, doloremque temporibus reiciendis maiores!
+    Beatae illum, maiores debitis id porro fugit velit mollitia sed corporis repudiandae vero! Harum dolorem quis incidunt, labore adipisci necessitatibus ea facere nam esse error atque quam repellat itaque ratione.</p>
+
+    <iframe frameborder="0" id="tela" name="tela1" srcdoc="<h1>Escolha uma opção acima</h1><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat nihil velit cupiditate ullam consequuntur ratione itaque et, perspiciatis exercitationem error ipsam corrupti, veniam consectetur praesentium eaque, doloremque temporibus reiciendis maiores!"> <!--Dentro do srcdoc, conseguimos colocar html. Dá até pra coloar imagens(src entre aspas simples)-->
+        <p>Infelizmente, seu navegador não é compatível</p>
+    </iframe>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat nihil velit cupiditate ullam consequuntur ratione itaque et, perspiciatis exercitationem error ipsam corrupti, veniam consectetur praesentium eaque, doloremque temporibus reiciendis maiores!
+    Beatae illum, maiores debitis id porro fugit velit mollitia sed corporis repudiandae vero! Harum dolorem quis incidunt, labore adipisci necessitatibus ea facere nam esse error atque quam repellat itaque ratione.</p>
+
+</body>
+</html>

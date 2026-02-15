@@ -1,0 +1,26 @@
+
+div.bloco {
+
+    background-image: url(../../Docs/img/wallpaper003.jpg);
+    height: 200px;
+    border: 1px solid #000;
+    border-radius: 1rem;
+    margin: 0.5rem;
+    max-width: 1000px;
+}
+
+div#q1 {
+    background-position: left top; /*Padrão*/
+}
+
+div#q2 {
+    background-position: left center; 
+}
+
+div#q3 {
+    background-position: right bottom; 
+}
+
+div#q4 {
+    background-position: center center; 
+}

@@ -1,0 +1,118 @@
+@charset 'UTF-8';
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --offWhite: #ececec;
+    --notBlack: #1a1a1a;
+    --notWhite: #7c7c7c;
+    --notBlackAlfa: rgba(26, 26, 26, 0.658);
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth; /*Para rolar suavemente*/
+}
+
+html, body {
+    min-height: 100%;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: var(--offWhite);
+}
+
+header {
+    background-color: var(--notBlack);
+    color: var(--offWhite);
+    text-align: center;
+    padding: 1rem;
+}
+
+header > h1 {
+    padding-top: 1.5rem;
+    font-variant: small-caps; /*Transforma tudo em uppercase mas ele também coloca a inicial maior!*/
+}
+
+header > p {
+    margin-top: 1rem;
+}
+
+.link {
+    text-decoration: none;
+    padding: 4px;
+    border-radius: 0.3rem;
+    transition: background-color 0.25s ease-in-out, color 0.25s ease-in-out;
+}
+
+.link::before {
+    content: '🔗';
+}
+
+.link:visited {
+    color: var(--offWhite)
+}
+
+.link:hover {
+    background-color: var(--offWhite) ;
+    color: var(--notBlack);
+}
+
+section {
+    padding: 10vh 0vw 10vh 5vw;
+    line-height: 2rem; /*Altura entre linhas*/
+}
+
+section > p {
+    padding-bottom: 1rem;
+}
+
+.no-img {
+    background-color: var(--offWhite);
+    color: var(--notBlack);
+}
+
+.no-img p {
+    padding: 1rem;
+    width: 360px;
+}
+
+.img {
+    background-color: var(--notWhite);
+    color: var(--offWhite);
+    text-shadow: 2px 2px 2px var(--notBlack);
+    box-shadow: inset 0px 0px 12px 0px var(--notBlack);
+    background-position: right center;
+    background-size: cover;
+    background-attachment: fixed; /*Efeito paralax*/
+}
+
+#img-01 {
+    background-image: url('imagens/background001.jpg');
+}
+
+#img-02 {
+    background-image: url('imagens/background002.jpg');
+}
+
+.img p {
+    background-color: var(--notBlackAlfa);
+    padding: 1rem;
+    width: 360px;
+    border-radius: 0.7rem;
+}
+
+
+footer {
+    background-color: var(--notBlack);
+    color: var(--offWhite);
+    padding: 1rem;
+    text-align: center;
+}

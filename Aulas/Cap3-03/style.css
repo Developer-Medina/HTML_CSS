@@ -1,0 +1,18 @@
+
+#container {
+    position: relative; /*Isso já é padrão, mas sejamos explícitos*/
+    height: 500px;
+    padding: 10px;
+    background-color: purple;
+}
+
+#conteudo {
+    position: absolute; /*Para que possamos configurar top e left*/
+    height: 200px;
+    width: 400px;
+    background-color: yellow;
+    top: 50%; /*Em vez de usarmos um falor, usarmemos metade*/
+    left: 50%; /*aqui também*/
+    /*Isso já faz ficar na metade, mas considerando o ponto left top do retângulo. Para melhorarmos, fazemos assim: */
+    transform: translate(-50%, -50%); /*Mexe na posição do componente*/
+}
